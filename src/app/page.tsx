@@ -40,7 +40,7 @@ export default function SplashPage() {
         </div>
 
         {/* Title */}
-        <h1 className="text-4xl font-bold mb-2">Cerita Rakyat</h1>
+        <h1 className="text-4xl font-bold mb-2">Kisah Nusa</h1>
         <h2 className="text-xl font-medium text-white/80 mb-4">Indonesia</h2>
 
         {/* Tagline */}

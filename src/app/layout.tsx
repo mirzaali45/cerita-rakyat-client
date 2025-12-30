@@ -52,13 +52,13 @@ import { MaintenanceProvider } from "@/components/providers/maintenance-provider
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Cerita Rakyat Indonesia",
+  title: "Kisah Nusa",
   description: "Aplikasi membaca cerita rakyat Indonesia untuk anak-anak",
-  manifest: "/manifest.webmanifest",
+  manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Cerita Rakyat",
+    title: "Kisah Nusa",
   },
 };
 
